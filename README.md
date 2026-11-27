@@ -1,6 +1,6 @@
 # 大哥云官网
 
-大哥云官网入口：[点击进入大哥云官网](https://aff.kitdude.com/dage)
+大哥云官网入口：[点击进入大哥云官网](https://aff.kitdude.com/dage?utm_source=github.com%2FPlane009%2Fdageyun&utm_content=article_inline)
 
 大哥云提供 Trojan 协议节点服务，套餐覆盖月付、季付和年付，月流量从 15 GB 到 500 GB，适合轻量备用、日常访问和较大流量需求。想快速了解大哥云价格、优惠码、套餐区别和购买注意事项，可以直接查看下面的整理。
 
@@ -47,7 +47,7 @@
 
 ### 大哥云官网地址是什么？
 
-大哥云官网入口为：[https://aff.kitdude.com/dage](https://aff.kitdude.com/dage)。
+大哥云官网入口为：[https://aff.kitdude.com/dage](https://aff.kitdude.com/dage?utm_source=github.com%2FPlane009%2Fdageyun&utm_content=article_inline)。
 
 ### 大哥云支持什么协议？
 
@@ -63,4 +63,4 @@
 
 ## 进入大哥云官网
 
-[点击进入大哥云官网，查看套餐和优惠](https://aff.kitdude.com/dage)
+[点击进入大哥云官网，查看套餐和优惠](https://aff.kitdude.com/dage?utm_source=github.com%2FPlane009%2Fdageyun&utm_content=article_inline)
